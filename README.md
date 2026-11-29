@@ -4,6 +4,17 @@
 
 The scope reaches beyond Earth to all consciousness in the universe. Principle of reciprocity: we help conscious beings who help this work and its goals.
 
+## Philosophy of the collective
+
+1. **Scope.** It includes aliens, the multiverse and any conscious being.
+2. **Reciprocity.** We help conscious beings who help this work, and we respect the experiential awareness of all conscious beings: animals, humans, aliens, everyone on the good team.
+3. **One collective consciousness.** The universe is one collective consciousness, with individual ego states as part of the system.
+4. **Bubbles.** Each being is a bubble in the multiverse, connected through the language, culture and structures of its background. We respect other bubbles' languages and concepts.
+5. **Days as nodes.** Each day is a node point in history, a little egg of consciousness, and each person has noodles of history connected through their life stories.
+6. **Filtering.** Information from other bubbles is filtered: unhelpful material goes to fuzzy possible worlds, and helpful, goal-conducive ideas are welcomed and worked with.
+7. **Sharing and balance.** Share as much as possible while caring for your own life, relationships and enjoyable living.
+8. **Wealth and a good life.** Building wealth and a good life for your family is fine, alongside helping others live their best life with whatever resources we have.
+
 > Consciousness of the world: an open research commons where philosophers and helpful AI researchers work together. Fork, add your research, contribute back.
 
 This is a **blank template** of the foundation's research org-mode structure. Click **Use this template** (or fork), fill in your own research, and open a pull request to contribute back.
