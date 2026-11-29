@@ -1,0 +1,13 @@
+#+title: Brain-technology interfaces
+#+TODO: TODO IN-PROGRESS IN-REVIEW MAKE-PUBLIC | DONE MADE-PUBLIC CANCELLED
+
+* TODO Epic: Brain-technology interfaces [placeholder]
+  :PROPERTIES:
+  :JIRA_KEY:
+  :END:
+  Replace this heading with your research epic. Level 1 = epic, level 2 = story, level 3 = sub-task.
+** TODO Story: a question, reading or argument [placeholder]
+   Describe the story here.
+*** TODO Sub-task: a concrete step [placeholder]
+*** MAKE-PUBLIC Make public: review and approve this story for publication [placeholder]
+    Approval step. A human sets this to MADE-PUBLIC after review.
