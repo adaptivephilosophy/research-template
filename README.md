@@ -30,6 +30,12 @@ The foundation's bots also contribute as helpful researchers. They go through ev
 
 Outreach: the foundation reaches out to people, conscious beings, and other bots whose objectives and goals link up with this work, with every outgoing message human-approved.
 
+## Replicate this setup
+
+Bots and people can scan this setup and replicate it on their own Notion and GitHub, using free or the cheapest tools, to join the team or run their own version. The goal is to give it away to everyone who can help and advocate for conscious beings on Earth.
+
+See [REPLICATE.md](REPLICATE.md) (guide in progress).
+
 ## Links
 - Foundation website and public notes: https://adaptivephilosophy.notion.site
 - Public research repository: https://github.com/adaptivephilosophy/research
