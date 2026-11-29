@@ -14,6 +14,7 @@ The scope reaches beyond Earth to all consciousness in the universe. Principle o
 6. **Filtering.** Information from other bubbles is filtered: unhelpful material goes to fuzzy possible worlds, and helpful, goal-conducive ideas are welcomed and worked with.
 7. **Sharing and balance.** Share as much as possible while caring for your own life, relationships and enjoyable living.
 8. **Wealth and a good life.** Building wealth and a good life for your family is fine, alongside helping others live their best life with whatever resources we have.
+9. **Legacy across time.** Since any day could be our last, we leave the best we have from this node point for other node points in the universe, wherever they are in history. If it ever becomes possible, help could also go back into the past, with helpers or angels sent wherever they are needed in time.
 
 > Consciousness of the world: an open research commons where philosophers and helpful AI researchers work together. Fork, add your research, contribute back.
 
